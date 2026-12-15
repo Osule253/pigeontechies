@@ -1,6 +1,9 @@
 import { useState } from "react";
 import Training from "./pages/training";
 import SecurityToolkit from "./pages/SecurityToolkit";
+import Newsroom from "./pages/Newsroom";
+import AdminLogin from "./pages/AdminLogin";
+import AdminDashboard from "./pages/AdminDashboard";
 import {
   ArrowRight,
   Check,
@@ -66,6 +69,20 @@ const services = [
 ];
 
 function App() {
+  if (window.location.pathname === "/news") {
+    return <Newsroom />;
+  }
+
+
+  if (window.location.pathname === "/admin/login") {
+    return <AdminLogin />;
+  }
+
+  if (window.location.pathname === "/admin") {
+    return <AdminDashboard />;
+  }
+
+
     if (window.location.pathname === "/training") {
     return <Training />;
   }
