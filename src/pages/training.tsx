@@ -1,17 +1,20 @@
 import { useState } from "react";
-import { useState } from "react";
+import "./training.css";
+
 export default function Training() {
   const [submitted, setSubmitted] = useState(false);
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setSubmitted(true);
-  }; {
+  };
+
   return (
     <main className="training-page">
-        <a href="/" className="training-back">
-  ← Back to Home
-</a>
+      <a href="/" className="training-back">
+        ← Back to Home
+      </a>
+
       <section className="training-hero">
         <span className="training-eyebrow">PIGEON TECHIES TRAINING</span>
         <h1>Learn. Build. Secure.</h1>
@@ -23,15 +26,13 @@ export default function Training() {
 
       <section className="training-courses">
         <article className="training-course-card">
-          <div className="training-course-icon">
-            💻
-          </div>
+          <div className="training-course-icon">💻</div>
           <h2>Web Development</h2>
           <ul className="training-course-list">
-  <li>HTML & CSS</li>
-  <li>JavaScript & React</li>
-  <li>Building real websites</li>
-</ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript & React</li>
+            <li>Building real websites</li>
+          </ul>
           <p>
             Learn how to build modern websites and web applications
             from the ground up.
@@ -39,15 +40,13 @@ export default function Training() {
         </article>
 
         <article className="training-course-card">
-          <div className="training-course-icon">
-            🛡️
-          </div>
+          <div className="training-course-icon">🛡️</div>
           <h2>Cybersecurity</h2>
           <ul className="training-course-list">
-  <li>Cybersecurity fundamentals</li>
-  <li>Online safety</li>
-  <li>Security best practices</li>
-</ul>
+            <li>Cybersecurity fundamentals</li>
+            <li>Online safety</li>
+            <li>Security best practices</li>
+          </ul>
           <p>
             Learn the foundations of cybersecurity and how to protect
             digital systems.
@@ -91,16 +90,18 @@ export default function Training() {
             Why do you want to join?
             <textarea rows={5} />
           </label>
-            {submitted && (
-  <div className="training-success">
-    Registration received successfully!
-  </div>
-)}
+
+          {submitted && (
+            <div className="training-success">
+              Registration received successfully!
+            </div>
+          )}
+
           <button type="submit" className="training-submit">
-  Register Now
-</button>
+            Register Now
+          </button>
         </form>
       </section>
     </main>
   );
-  }
+}

@@ -1,5 +1,6 @@
 import { useState } from "react";
-import Training from "./pages/Training";
+import Training from "./pages/training";
+import SecurityToolkit from "./pages/SecurityToolkit";
 import {
   ArrowRight,
   Check,
@@ -67,6 +68,10 @@ const services = [
 function App() {
     if (window.location.pathname === "/training") {
     return <Training />;
+  }
+
+  if (window.location.pathname === "/security-toolkit") {
+    return <SecurityToolkit />;
   }
   const [theme, setTheme] = useState<Theme>("obsidian");
   const [menuOpen, setMenuOpen] = useState(false);
@@ -305,40 +310,89 @@ function App() {
           </div>
         </section>
 
-        {/* ================= WORK / COMING SOON ================= */}
+        {/* ================= WORK / PROJECTS ================= */}
         <section className="work section" id="work">
           <div className="section-label">
             <span>03</span>
             OUR WORK
           </div>
 
-          <div className="coming-soon">
-            <div className="coming-soon-orbit">
-              <div className="orbit orbit-1" />
-              <div className="orbit orbit-2" />
-              <div className="orbit-dot" />
+          <div className="projects-intro">
+            <span className="coming-tag">PIGEON TECHIES / DIGITAL PRODUCTS</span>
+            <h2>
+              BUILT TO
+              <br />
+              <span>MAKE AN IMPACT.</span>
+            </h2>
+            <p>
+              Explore digital products and tools developed by Pigeon Techies.
+              Practical technology designed to solve real problems.
+            </p>
+          </div>
+
+          <article className="project-feature">
+            <div className="project-visual">
+              <div className="project-shield">
+                <span>PT</span>
+                <strong>SECURITY</strong>
+                <small>SECURE · LEARN · TEST</small>
+              </div>
+              <span className="project-number">PROJECT / 001</span>
             </div>
 
-            <div className="coming-soon-content">
-              <span className="coming-tag">PROJECTS / 001</span>
+            <div className="project-details">
+              <div className="project-meta">
+                <span>ANDROID APPLICATION</span>
+                <span className="project-status">
+                  <i /> AVAILABLE
+                </span>
+              </div>
 
-              <h2>
-                COMING
-                <br />
-                <span>SOON.</span>
-              </h2>
+              <h3>PIGEON SECURITY TOOLKIT</h3>
 
               <p>
-                We're currently building something exciting. Our projects and
-                digital creations will be showcased here soon.
+                A practical Android security utility developed by Pigeon
+                Techies for security learning, mobile diagnostics and
+                responsible security testing.
               </p>
 
-              <div className="coming-status">
-                <span className="status-dot" />
-                WORK IN PROGRESS
+              <div className="project-features">
+                <span>01 / SECURITY LEARNING</span>
+                <span>02 / MOBILE DIAGNOSTICS</span>
+                <span>03 / RESPONSIBLE TESTING</span>
               </div>
+
+              <div className="project-version">
+                <span>LATEST RELEASE</span>
+                <strong>v1.3.2</strong>
+              </div>
+
+              <div className="project-actions">
+                <a
+                  href="https://github.com/Osule253/pigeon-security-toolkit/releases/latest/download/app-release.apk"
+                  className="project-download"
+                >
+                  DOWNLOAD APK <span>↓</span>
+                </a>
+
+                <a
+                  href="/security-toolkit"
+                  className="project-view"
+                >
+                  VIEW PROJECT <span>→</span>
+                </a>
+              </div>
+
+              <a
+                className="project-github"
+                href="https://github.com/Osule253/pigeon-security-toolkit/releases"
+                target="_blank"
+                rel="noreferrer"
+              >
+                VIEW ALL RELEASES ↗
+              </a>
             </div>
-          </div>
+          </article>
         </section>
 
         {/* ================= FOUNDER ================= */}
