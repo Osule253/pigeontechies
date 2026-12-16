@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "pigeontechies",
+  "keep_vars": true,
   "main": "./worker/index.js",
   "compatibility_date": "2026-12-16",
   "assets": {
