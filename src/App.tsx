@@ -141,6 +141,9 @@ function App() {
           <a href="/training" onClick={() => setMenuOpen(false)}>
            Training
  </a>
+          <a href="/news" onClick={() => setMenuOpen(false)}>
+            Newsroom
+          </a>
    
           <a href="#contact" onClick={() => setMenuOpen(false)}>
             Contact
@@ -230,6 +233,9 @@ function App() {
 
               <a href="#work" className="button button-outline">
                 EXPLORE OUR WORK
+              </a>
+              <a href="/news" className="button button-outline">
+                READ NEWSROOM
               </a>
             </div>
           </div>

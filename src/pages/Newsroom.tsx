@@ -107,7 +107,7 @@ export default function Newsroom() {
                 <img
                   src={article.cover_image}
                   alt={article.title}
-                  style={{width:"100%",height:210,objectFit:"cover"}}
+                  style={{width:"100%",height:260,objectFit:"contain",display:"block",background:"#080b10"}}
                 />
               )}
 
