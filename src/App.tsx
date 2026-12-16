@@ -1,3 +1,4 @@
+import Advertise from "./pages/Advertise";
 import { useState } from "react";
 import Training from "./pages/training";
 import SecurityToolkit from "./pages/SecurityToolkit";
@@ -73,6 +74,7 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [themeOpen, setThemeOpen] = useState(false);
 
+  if (window.location.pathname === "/advertise") return <Advertise />;
   if (window.location.pathname === "/news" || window.location.pathname.startsWith("/news/")) {
     return <Newsroom />;
   }
