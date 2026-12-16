@@ -76,6 +76,7 @@ export default function Advertise() {
     setLoading(true);
 
     let imagePath = "";
+    let stage = "image upload";
 
     try {
       const extension = image.name.split(".").pop()?.toLowerCase() || "jpg";
@@ -89,6 +90,8 @@ export default function Advertise() {
         });
 
       if (uploadError) throw uploadError;
+
+      stage = "database submission";
 
       const { data } = supabase.storage
         .from("newsroom-media")
@@ -127,8 +130,14 @@ export default function Advertise() {
       if (imagePath) {
         await supabase.storage.from("newsroom-media").remove([imagePath]);
       }
-      const detail = error instanceof Error ? error.message : "Unknown error";
-      setMessage(`Submission failed: ${detail}`);
+      let detail = "Unknown error";
+      if (error && typeof error === "object") {
+        const e = error as Record<string, unknown>;
+        detail = String(e.message || e.error || JSON.stringify(error));
+      } else if (error) {
+        detail = String(error);
+      }
+      setMessage(`Submission failed during ${stage}: ${detail}`);
     } finally {
       setLoading(false);
     }
