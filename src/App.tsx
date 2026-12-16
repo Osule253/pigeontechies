@@ -73,7 +73,7 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [themeOpen, setThemeOpen] = useState(false);
 
-  if (window.location.pathname === "/news") {
+  if (window.location.pathname === "/news" || window.location.pathname.startsWith("/news/")) {
     return <Newsroom />;
   }
 
