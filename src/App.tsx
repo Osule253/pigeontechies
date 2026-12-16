@@ -73,27 +73,28 @@ function App() {
   const [theme, setTheme] = useState<Theme>("obsidian");
   const [menuOpen, setMenuOpen] = useState(false);
   const [themeOpen, setThemeOpen] = useState(false);
+  const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
 
-  if (window.location.pathname === "/advertise") return <Advertise />;
-  if (window.location.pathname === "/news" || window.location.pathname.startsWith("/news/")) {
+  if (pathname === "/advertise") return <Advertise />;
+  if (pathname === "/news" || pathname.startsWith("/news/")) {
     return <Newsroom />;
   }
 
 
-  if (window.location.pathname === "/admin/login") {
+  if (pathname === "/admin/login") {
     return <AdminLogin />;
   }
 
-  if (window.location.pathname === "/admin") {
+  if (pathname === "/admin") {
     return <AdminDashboard />;
   }
 
 
-    if (window.location.pathname === "/training") {
+    if (pathname === "/training") {
     return <Training />;
   }
 
-  if (window.location.pathname === "/security-toolkit") {
+  if (pathname === "/security-toolkit") {
     return <SecurityToolkit />;
   }
   return (

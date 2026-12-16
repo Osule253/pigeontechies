@@ -1,0 +1,8 @@
+/advertise/ /advertise 301
+/advertise /index.html 200
+/news/* /index.html 200
+/news /index.html 200
+/admin/* /index.html 200
+/admin /index.html 200
+/training /index.html 200
+/security-toolkit /index.html 200
