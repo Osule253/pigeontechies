@@ -128,8 +128,19 @@ export default function Advertise() {
       e.currentTarget.reset();
     } catch (error) {
       if (imagePath) {
-        await supabase.storage.from("newsroom-media").remove([imagePath]);
+        try {
+          const { error: cleanupError } = await supabase.storage
+            .from("newsroom-media")
+            .remove([imagePath]);
+
+          if (cleanupError) {
+            console.warn("Advertisement image cleanup failed:", cleanupError.message);
+          }
+        } catch (cleanupError) {
+          console.warn("Advertisement image cleanup failed:", cleanupError);
+        }
       }
+
       let detail = "Unknown error";
       if (error && typeof error === "object") {
         const e = error as Record<string, unknown>;
