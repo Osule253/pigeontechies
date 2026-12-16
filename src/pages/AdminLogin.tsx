@@ -1,11 +1,22 @@
 import { useState } from "react";
-import { supabase } from "../lib/supabase";
+import { supabase, supabaseConfigured } from "../lib/supabase";
 
 export default function AdminLogin() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+
+  if (!supabaseConfigured) {
+    return (
+      <main style={{maxWidth:500,margin:"80px auto",padding:24,fontFamily:"Arial"}}>
+        <h1>PIGEON TECHIES</h1>
+        <h2>Administrator configuration missing</h2>
+        <p>Cloudflare is missing VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY.</p>
+        <p>Add both under Production environment variables, then redeploy.</p>
+      </main>
+    );
+  }
 
   async function login(e: React.FormEvent) {
     e.preventDefault();

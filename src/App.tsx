@@ -69,6 +69,10 @@ const services = [
 ];
 
 function App() {
+  const [theme, setTheme] = useState<Theme>("obsidian");
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [themeOpen, setThemeOpen] = useState(false);
+
   if (window.location.pathname === "/news") {
     return <Newsroom />;
   }
@@ -90,10 +94,6 @@ function App() {
   if (window.location.pathname === "/security-toolkit") {
     return <SecurityToolkit />;
   }
-  const [theme, setTheme] = useState<Theme>("obsidian");
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [themeOpen, setThemeOpen] = useState(false);
-
   return (
     <div className={`site theme-${theme}`}>
       <div className="noise" />
