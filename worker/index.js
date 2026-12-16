@@ -37,9 +37,14 @@ export default {
     const supabaseKey = env.SUPABASE_ANON_KEY || env.VITE_SUPABASE_ANON_KEY;
 
     if (!supabaseUrl || !supabaseKey) {
-      return new Response("Sitemap configuration is incomplete.", {
-        status: 503,
-      });
+      const missing = [];
+      if (!supabaseUrl) missing.push("SUPABASE_URL or VITE_SUPABASE_URL");
+      if (!supabaseKey) missing.push("SUPABASE_ANON_KEY or VITE_SUPABASE_ANON_KEY");
+
+      return new Response(
+        `Missing Worker runtime bindings: ${missing.join(", ")}`,
+        { status: 503 }
+      );
     }
 
     try {
