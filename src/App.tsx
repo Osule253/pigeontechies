@@ -73,6 +73,7 @@ function App() {
   const [theme, setTheme] = useState<Theme>("obsidian");
   const [menuOpen, setMenuOpen] = useState(false);
   const [themeOpen, setThemeOpen] = useState(false);
+  const [showChristmasBanner, setShowChristmasBanner] = useState(true);
   const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
 
   if (pathname === "/advertise") return <Advertise />;
@@ -205,6 +206,19 @@ function App() {
       </header>
 
       <main>
+        {showChristmasBanner && (
+          <section className="christmas-banner" aria-label="Pigeon Techies Christmas greeting">
+            <img className="christmas-banner-art" src="/christmas-banner.svg" alt="" />
+            <div className="christmas-snow" aria-hidden="true" />
+            <div className="christmas-banner-copy">
+              <span className="christmas-kicker">PIGEON TECHIES · SEASONAL MESSAGE</span>
+              <h2>MERRY <span>CHRISTMAS</span></h2>
+              <p>Wishing you a season filled with ideas, innovation and new possibilities.</p>
+              <span className="christmas-signoff">BUILDING THE FUTURE, TOGETHER.</span>
+            </div>
+            <button className="christmas-close" type="button" aria-label="Close Christmas banner" onClick={() => setShowChristmasBanner(false)}>×</button>
+          </section>
+        )}
         {/* ================= HERO ================= */}
         <section className="hero" id="home">
           <div className="hero-grid" />

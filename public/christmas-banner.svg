@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071b1b"/><stop offset=".55" stop-color="#102e2a"/><stop offset="1" stop-color="#061514"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#e9c878" stop-opacity=".38"/><stop offset="1" stop-color="#e9c878" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="520" fill="url(#bg)"/>
+<ellipse cx="800" cy="220" rx="520" ry="250" fill="url(#glow)"/>
+<g fill="#fff" opacity=".8">
+<circle cx="120" cy="75" r="3"/><circle cx="245" cy="155" r="2"/><circle cx="390" cy="62" r="3"/><circle cx="560" cy="118" r="2"/><circle cx="710" cy="52" r="3"/><circle cx="940" cy="90" r="2"/><circle cx="1100" cy="50" r="3"/><circle cx="1280" cy="120" r="2"/><circle cx="1450" cy="65" r="3"/>
+</g>
+<path d="M80 0 Q390 170 800 30 T1520 5" fill="none" stroke="#d7b46b" stroke-width="3"/>
+<g fill="#f5d88e"><circle cx="180" cy="55" r="7"/><circle cx="360" cy="112" r="6"/><circle cx="550" cy="95" r="7"/><circle cx="760" cy="42" r="6"/><circle cx="970" cy="60" r="7"/><circle cx="1190" cy="46" r="6"/><circle cx="1390" cy="40" r="7"/></g>
+<g transform="translate(1180 90)">
+<path d="M100 0 L0 150 H200Z" fill="#174d3b"/><path d="M100 65 L-25 230 H225Z" fill="#0e392e"/><path d="M100 145 L-55 330 H255Z" fill="#092b25"/><rect x="85" y="320" width="30" height="55" fill="#8b6338"/>
+<path d="M100 -15 L88 10 H112Z" fill="#f5d88e"/>
+<g fill="#e7c36e"><circle cx="50" cy="145" r="9"/><circle cx="145" cy="190" r="8"/><circle cx="75" cy="250" r="9"/><circle cx="170" cy="280" r="8"/></g>
+<g fill="#b94c3d"><circle cx="135" cy="125" r="9"/><circle cx="35" cy="210" r="8"/><circle cx="190" cy="235" r="9"/></g></g>
+<g transform="translate(90 175) scale(.72)" opacity=".8">
+<path d="M100 0 L0 150 H200Z" fill="#174d3b"/><path d="M100 65 L-25 230 H225Z" fill="#0e392e"/><path d="M100 145 L-55 330 H255Z" fill="#092b25"/><rect x="85" y="320" width="30" height="55" fill="#8b6338"/>
+<g fill="#e7c36e"><circle cx="50" cy="145" r="9"/><circle cx="145" cy="190" r="8"/><circle cx="75" cy="250" r="9"/></g></g>
+<path d="M0 465 Q350 430 700 470 T1600 450 V520 H0Z" fill="#e8f1e9" opacity=".08"/>
+</svg>
