@@ -407,3 +407,171 @@
     text-align: center;
   }
 }
+
+/* PIGEON TECHIES MAINTENANCE SYSTEM */
+
+.security-maintenance-banner,
+.security-maintenance-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  margin: 24px 0;
+  background: rgba(200,255,53,.06);
+  border: 1px solid rgba(200,255,53,.3);
+  border-radius: 14px;
+  color: var(--security-accent);
+}
+
+.security-maintenance-banner strong,
+.security-maintenance-status strong {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.security-maintenance-banner p,
+.security-maintenance-status p {
+  margin: 9px 0 0;
+  color: #b8c0bc;
+  line-height: 1.7;
+}
+
+.security-disabled {
+  opacity: .55;
+  cursor: not-allowed;
+  pointer-events: none;
+  filter: grayscale(.5);
+}
+
+button.security-disabled {
+  border: 0;
+}
+
+.security-modal-backdrop {
+  position: fixed;
+  z-index: 99999;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(0,0,0,.82);
+  backdrop-filter: blur(7px);
+  overflow-y: auto;
+}
+
+.security-modal {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  padding: 35px 27px;
+  background: #111414;
+  color: #f5f5f5;
+  border: 1px solid rgba(200,255,53,.35);
+  border-radius: 20px;
+  box-shadow: 0 25px 90px rgba(0,0,0,.6);
+  text-align: center;
+}
+
+.security-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.security-modal-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 22px;
+  border: 1px solid rgba(200,255,53,.4);
+  border-radius: 50%;
+  color: var(--security-accent);
+  background: rgba(200,255,53,.07);
+}
+
+.security-modal h2 {
+  margin: 14px 0;
+  font-size: clamp(25px, 6vw, 34px);
+  line-height: 1.2;
+}
+
+.security-modal h2 span {
+  color: var(--security-accent);
+}
+
+.security-modal > p:not(.security-kicker) {
+  color: #aeb7b2;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.security-notify-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 24px;
+  padding: 13px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--security-accent);
+  color: #101309;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .6px;
+  cursor: pointer;
+}
+
+.security-notify-button:hover {
+  background: #e0ff8c;
+}
+
+.security-notify-message {
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(200,255,53,.07);
+  color: var(--security-accent) !important;
+  font-size: 12px !important;
+}
+
+.security-dismiss {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px;
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 9px;
+  background: transparent;
+  color: #d4d9d5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.security-modal > small {
+  display: block;
+  margin-top: 23px;
+  color: #707b75;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+  .security-modal {
+    padding: 32px 20px 25px;
+  }
+}
